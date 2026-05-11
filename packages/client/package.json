@@ -21,7 +21,7 @@
     "@elysiajs/eden": "^1.4.6",
     "ai": "^6.0.3",
     "dotenv": "^17.2.3",
-    "drizzle-orm": "^0.45.1",
+    "drizzle-orm": "^0.45.2",
     "elysia": "latest",
     "zod": "^4.2.1"
   },
